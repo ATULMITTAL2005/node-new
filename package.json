@@ -1,0 +1,28 @@
+{
+  "name": "task-manager-crud",
+  "version": "1.0.0",
+  "description": "Task management system with MySQL and Node.js CRUD operations",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "init-db": "node scripts/init-database.js"
+  },
+  "keywords": [
+    "task",
+    "crud",
+    "mysql",
+    "nodejs",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
